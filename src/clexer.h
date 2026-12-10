@@ -1,7 +1,7 @@
-#ifndef LEXER_H
-#define LEXER_H
+#ifndef CLEXER_H
+#define CLEXER_H
 
-#include <stdlib.h>
+// #include <stdlib.h>
 #include <stdint.h>
 #include <stdbool.h>
 
@@ -279,6 +279,7 @@ typedef struct {
 
 
 
+// TODO: I should've just named this clexer_state_t;
 typedef struct {
     const char *buff;
     size_t index;
@@ -459,4 +460,4 @@ void clexer_init(clexstate_t *restrict state, const char *restrict buff);
 
 
 
-#endif  /* #ifndef LEXER_H */
+#endif  /* #ifndef CLEXER_H */

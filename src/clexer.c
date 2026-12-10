@@ -3,8 +3,9 @@
 #include <string.h>
 #include <stdio.h>
 #include <stdarg.h>
-#include "lexer.h"
+
 #include "toolbox/debug.h"
+#include "clexer.h"
 
 #ifdef __OPTIMIZE_SIZE__
 #undef __inline__
@@ -1340,7 +1341,7 @@ __todo static void next_token_num_hex(clexstate_t *restrict state, token_t *rest
     // create token
     *token = (token_t){
         .start  = buff + start_index,
-        .len    = index[0] - start_index + 1,
+        .len    = index[0] - start_index,
         .line   = state->line,
         .column = state->column,
         .type   = TOKEN_CONSTANT,
